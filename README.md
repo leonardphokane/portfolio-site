@@ -21,7 +21,8 @@ Includes a demo recording for quick preview.
 
 
 ## 🎥 Demo Recording
-File: portfolio_site.mp4
+[▶️ Watch the recording](images/portfolio-site-recording.mp4)
+
 
 Format: MP4
 
