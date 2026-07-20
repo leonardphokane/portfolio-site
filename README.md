@@ -1,6 +1,6 @@
 
 
-![header](images/footer.png)
+![header](images/header.png)
 
 ![Launch](https://img.shields.io/badge/Send%20the%20Link-Launch-brightgreen?style=for-the-badge&logo=rocket)
 ![Demo](https://img.shields.io/badge/Send%20the%20Link-Demo-blue?style=for-the-badge&logo=video)
@@ -19,7 +19,6 @@ Includes a demo recording for quick preview.
 👉 ![Watch the recording on Google Drive](https://drive.google.com/file/d/1OYvtk3aXciWct_cgjjIrLo2eAGgnJD1B/view?usp=sharing)
 
 
----
 
 ## 🎥 Demo Recording
 File: portfolio_site.mp4
@@ -75,5 +74,7 @@ git clone https://github.com/leonardphokane/portfolio-site.git
 
 ## 📄 License
 MIT License — feel free to use and adapt.
+
+> 🚀 Initialised and pushed to GitHub — foundation for a professional, AI‑focused portfolio.
 
 ![footer](images/footer.png)
