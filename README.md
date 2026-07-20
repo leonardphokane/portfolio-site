@@ -16,12 +16,13 @@
 A modern, responsive portfolio showcasing projects, skills, and achievements.  
 Includes a demo recording for quick preview.
 
-👉 ![Watch the recording on Google Drive](https://drive.google.com/file/d/1OYvtk3aXciWct_cgjjIrLo2eAGgnJD1B/view?usp=sharing)
+👉 ![Watch the recording on Google Drive](https://drive.google.com/file/d/1OYvtk3aXciWct_cgjjIrLo2eAGgnJD1B/)
 
 
 
 ## 🎥 Demo Recording
-[▶️ Watch the recording](images/portfolio-site-recording.mp4)
+
+[![▶️ Watch the demo](images/demo.png)](images/portfolio-site-recording.mp4)
 
 
 Format: MP4
