@@ -1,0 +1,57 @@
+.hero-image {
+  width: 150px;        /* adjust size */
+  height: 150px;       /* keep proportions */
+  border-radius: 50%;  /* makes it circular */
+  margin-bottom: 1rem; /* spacing below image */
+  display: block;      /* ensures proper centering */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+#about {
+  text-align: center; /* center-aligns the entire About section */
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+.badge {
+  font-size: 0.9rem;
+  color: #555;
+}
