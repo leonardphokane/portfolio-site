@@ -64,7 +64,7 @@ git clone https://github.com/leonardphokane/portfolio-site.git
 
 ## 📬 Contact Me
 
-<img src="images/profile.png" alt="Profile" width="120" height="120">
+<img src="images/profile.png" alt="Profile" width="400" height="400">
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/leonardphokane)
